@@ -1,0 +1,23 @@
+.practice-day > h2 { margin-block: 0 1rem; }
+.practice-day > section > .actions { margin-block-end: .65rem; }
+.practice-day > ol { list-style: none; padding-inline-start: 0; margin-block: 0; }
+.practice-day > ol > li {
+  display: grid;
+  justify-content: stretch;
+  gap: .45rem;
+  padding-block: .85rem;
+}
+.practice-day > ol > li > .section-heading { margin: 0; }
+.practice-day > ol > li > button { justify-self: start; }
+.practice-day > ol > li > p { margin: 0; white-space: pre-wrap; }
+.practice-day > ol > li > details { margin: 0; }
+.practice-date-name { display:flex; align-items:center; gap:1rem; }
+.practice-date-name time { min-width:3rem; text-align:center; text-transform:uppercase; font-size:.8rem; }
+.practice-date-name b { display:block; font:700 1.65rem var(--display); }
+.practice-date-row { width:100%; min-height:72px; }
+.practice-step { display:inline-block; margin-right:1rem; color:var(--muted); font-variant-numeric:tabular-nums; }
+.practice-day button { min-height:44px; }
+.web-sessions .practice-date-row { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.75rem; padding:1rem 0; background:transparent; }
+.practice-date-heading { padding-block:1rem; margin-bottom:1rem; border-bottom:1px solid var(--border); }
+.practice-date-heading h2 { margin:0; font:700 clamp(1.8rem,4vw,2.85rem)/1.1 var(--display); }
+.practice-date-heading > span { font-size:.875rem; color:var(--muted); }
